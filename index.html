@@ -1,0 +1,397 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Gopika ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="sparkles">✦　♡　✧　♡　✦</div>
+
+<!-- PAGE 1: WELCOME -->
+
+<section class="page active" id="page1">
+
+    <div class="tag">A SPECIAL DAY FOR SOMEONE SPECIAL</div>
+
+    <div class="cake">🎂</div>
+
+    <h1>Happy Birthday<br>Gopika! ❤️</h1>
+
+    <div class="date">DECEMBER 14 ✨</div>
+
+    <p>A little surprise made with lots of love.</p>
+
+    <div class="decoration">🦋 💗 🦋</div>
+
+    <button onclick="nextPage(2)">Start Your Surprise ♡</button>
+
+</section>
+<section class="page " id="page2">
+    <div class="audio-card">
+
+        <div class="audio-heart">♡</div>
+
+        <h2>A Special Message For You ❤️</h2>
+
+        <p>
+            Some feelings cannot be expressed through words,
+            so I saved them in my voice...
+        </p>
+
+        <h3>🎧 A Little Voice Note</h3>
+
+        <audio controls>
+            <source src="audio.mp3.mp4" type="audio/mpeg">
+        </audio>
+
+        <p class="audio-footer">
+            Listen with your heart ❤️
+        </p>
+
+    </div>
+     <button onclick="nextPage(3)">Start Your Surprise ♡</button>
+</section>
+
+<!-- PAGE 2: PASSWORD -->
+
+<section class="page" id="page3">
+
+    <div class="emoji">🔐</div>
+
+    <div class="tag">A LITTLE SECRET</div>
+
+    <h1>Wait Gopi! 🥺</h1>
+
+    <p>
+        Before opening your surprise,<br>
+        enter our secret password!
+    </p>
+
+    <input type="password" id="password"
+    placeholder="Enter secret password">
+
+    <button type= "button" onclick="checkPassword()">Unlock My Surprise ❤️</button>
+
+    <p id="error"></p>
+
+</section>
+
+<!-- PAGE 3: LETTER PART 1 -->
+
+<section class="page" id="page4">
+
+    <div class="emoji">💌</div>
+
+    <div class="tag">A LETTER FROM NITHI</div>
+
+    <h1>To Gopi!! 🫂❤️</h1>
+
+    <div class="letter">
+
+        Happy Birthday to someone truly special to me! 🎂
+
+        <br><br>
+
+        You are Always There for me 🥺 and I'm so
+        grateful to have you in my life.
+
+        <br><br>
+
+        Every moment with you is precious ♥️.
+
+        <br><br>
+
+        May this year bring you countless beautiful
+        moments and wonderful memories.
+
+    </div>
+
+    <button onclick="nextPage(5)">Continue Reading 💗</button>
+
+</section>
+
+<!-- PAGE 4: LETTER PART 2 -->
+
+<section class="page" id="page5">
+
+    <div class="emoji">🥺🫂</div>
+
+    <div class="tag">SOME WORDS FROM MY HEART</div>
+
+    <h1>Dear Gopi ❤️</h1>
+
+    <div class="letter">
+
+        Un birthday ku ennala nerula vara mudiyala
+        sorry. 😔
+
+        <br><br>
+
+        One thing I want to say, you are the friend
+        I never ever seen in my life. 🥹
+
+        <br><br>
+
+        No one else has treated me like you. 🫂🥺
+
+    </div>
+
+    <button onclick="nextPage(6)">Next Page ➜</button>
+
+</section>
+
+<!-- PAGE 5: LETTER PART 3 -->
+
+<section class="page" id="page6">
+
+    <div class="emoji">❤️</div>
+
+    <div class="tag">A SMALL FEELING</div>
+
+    <h1>Seriously Gopi!</h1>
+
+    <div class="letter">
+
+        Seriously I don't know what to say! 😫
+
+        <br><br>
+
+        I am not feeling well. I just need a hug
+        from you right now! 😫🥺🫂
+
+        <br><br>
+
+        I don't know why! 🤧
+
+        <br><br>
+
+        Enjoy your day with full of happiness! ✨
+
+        <br><br>
+
+        Byeee!!! 😚
+
+    </div>
+
+    <button onclick="nextPage(7)">One More Surprise 🎶</button>
+
+</section>
+
+<!-- PAGE 6: SPECIAL SONG -->
+
+<section class="page" id="page7">
+
+    <div class="emoji">🎶</div>
+
+    <div class="tag">A SONG FOR YOU</div>
+
+    <h1>Gopi, This Is For You! ❤️</h1>
+
+    <div class="letter">
+
+        Some songs express feelings
+        that words cannot explain. 🥺
+
+        <br><br>
+
+        <!-- Paste your selected song lines here -->
+
+        <div class="song-lines">
+            "ஓ… இதுவரை பார்த்த பெண்ணில் உனைபோல எனையாருமே😫
+             அழகாலே கொன்று தின்று உயிர் மீட்டு தரவில்லையே❤️
+             உன்னோடு நடக்கின்ற🫂சிறுதூரம்
+             கிடைக்கின்ற🥹சில நேரம்
+             என் வாழ்வின் வரமாகவே🥹🫴🏼"❤️
+        </div>
+
+    </div>
+
+    <button onclick="nextPage(8)">See Our Memories 📸</button>
+
+</section>
+
+<!-- PAGE 7: PHOTO MEMORIES -->
+
+<section class="page" id="page8">
+
+    <div class="emoji">📸</div>
+
+    <div class="tag">OUR LITTLE WORLD</div>
+
+    <h1>Our Memories ❤️</h1>
+
+    <p>Some moments become beautiful memories forever!</p>
+
+    <div class="photo-container">
+
+        <div class="photo-card">
+            <img src="photo1.jpeg" alt="Our Memory 1">
+            <p>Beautiful Memories 💗</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="photo2.jpeg" alt="Our Memory 2">
+            <p>My Favourite Moments 🥺</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="photo3.jpeg" alt="Our Memory 3">
+            <p>Forever Special 🫂</p>
+        </div>
+        <div class="photo-card">
+            <img src="photo4.jpeg" alt="Our Memory 3">
+            <p>Forever Special 🫂</p>
+        </div>
+    </div>
+
+    <button onclick="nextPage(9)">Watch Our Video 🎥</button>
+
+</section>
+
+<!-- PAGE 8: VIDEO SURPRISE -->
+
+<section class="page" id="page9">
+
+    <div class="emoji">🎥</div>
+
+    <div class="tag">A VIDEO JUST FOR YOU</div>
+
+    <h1>Our Special Video ❤️</h1>
+
+    <p>A little memory to make you smile!</p>
+
+    <div class="video-container">
+
+        <video controls playsinline preload="metadata">
+
+            <source src="birthday.mp4" type="video/mp4">
+
+            Your browser does not support video.
+
+        </video>
+
+    </div>
+
+    <button onclick="nextPage(10)">Final Surprise 🫂</button>
+
+</section><section class="page " id="page10">
+    <div class="audio-card">
+
+        <div class="audio-heart">♡</div>
+
+        <h2>A Special Message For You ❤️</h2>
+
+        <p>
+           I am waiting for your comments...
+        </p>
+
+        <h3>🎧 A Little Voice Note</h3>
+
+        <audio controls>
+            <source src="audio.mp4" type="audio/mpeg">
+        </audio>
+
+        <p class="audio-footer">
+            Listen with your heart ❤️
+        </p>
+
+    </div>
+     <button onclick="nextPage(11)">next.. ♡</button>
+</section>
+
+<!-- PAGE 9: FINAL SURPRISE -->
+
+<section class="page" id="page11">
+
+    <div class="cake">🎂</div>
+
+    <div class="tag">MADE WITH LOTS OF LOVE</div>
+
+    <h1>Happy Birthday<br>Gopi! ❤️</h1>
+
+    <div class="final-message">
+
+        Keep smiling always! 🥹
+
+        <br><br>
+
+        Thank you for being a beautiful part
+        of my life.
+
+        <br><br>
+
+        You will always be special to me! 🫂
+
+        <br><br>
+
+        With lots of love,
+
+        <h2>By Nithi 😅</h2>
+
+        <h2>HBD GOPI ♥️</h2>
+
+    </div>
+
+    <div class="hearts">💗 💕 💖 💗</div>
+
+</section>
+
+<script>
+
+// CHANGE PAGE
+
+function nextPage(pageNumber) {
+
+    document.querySelectorAll(".page").forEach(page => {
+
+        page.classList.remove("active");
+
+    });
+
+    document.getElementById("page" + pageNumber)
+    .classList.add("active");
+
+    window.scrollTo(0, 0);
+
+}
+
+// PASSWORD CHECK
+
+function checkPassword() {
+
+    let password = document.getElementById("password").value;
+
+    if (password === "1017") {
+
+        nextPage(4);
+
+    } else {
+
+        document.getElementById("error").innerHTML =
+        "Oops! Wrong password. Try again Gopi ❤️";
+
+    }
+
+}
+
+// ENTER KEY PASSWORD
+
+document.getElementById("password").addEventListener("keydown", function(event) {
+
+    if (event.key === "Enter") {
+
+        checkPassword();
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>
